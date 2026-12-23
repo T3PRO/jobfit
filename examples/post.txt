@@ -1,0 +1,21 @@
+Senior Backend Engineer at Harbour Pay
+
+Harbour Pay moves money for small shops. We are 60 people and love our coffee machine.
+
+What you will do
+You will own the ledger service and talk to our partner banks.
+
+What you bring
+- 4+ years of experience with Python
+- Very good knowledge of PostgreSQL, including query tuning
+- Experience with Kubernetes in production
+- You have been on call for a service
+- Experience with Kafka or a similar message queue
+- Fluent English
+
+Nice to have
+- Experience in a bank or a payment company
+- You have mentored other developers
+
+What we offer
+30 days of vacation and a budget for conferences.

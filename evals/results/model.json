@@ -1,0 +1,468 @@
+{
+ "model": "ollama/qwen3.5:4b",
+ "first": {
+  "points": 31,
+  "same verdict": 26,
+  "requirement not found": 0,
+  "shown, but it is missing": 0,
+  "too good": 1,
+  "too strict": 4
+ },
+ "new": {
+  "points": 16,
+  "same verdict": 15,
+  "requirement not found": 0,
+  "shown, but it is missing": 0,
+  "too good": 0,
+  "too strict": 1
+ },
+ "rows": [
+  {
+   "case": "backend",
+   "point": "years of experience with Python",
+   "right": "shown",
+   "got": "partly",
+   "note": "2.9 years in jobs that mention Python",
+   "lines": [
+    "Backend Developer, Kite Logistics March 2024 - present"
+   ]
+  },
+  {
+   "case": "backend",
+   "point": "PostgreSQL",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Reduced the slowest PostgreSQL queries from 9 seconds to 300 ms",
+    "Python, Django, FastAPI, PostgreSQL, Redis, Docker, Git"
+   ]
+  },
+  {
+   "case": "backend",
+   "point": "Kubernetes",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "backend",
+   "point": "on call",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "On call every fourth week, wrote the runbooks for the tracking service"
+   ]
+  },
+  {
+   "case": "backend",
+   "point": "Kafka",
+   "right": "partly",
+   "got": "partly",
+   "note": "no line has Kafka",
+   "lines": [
+    "Moved the nightly reports from cron jobs to a queue in Redis"
+   ]
+  },
+  {
+   "case": "backend",
+   "point": "Fluent English",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Languages: Swedish (native), English (fluent)"
+   ]
+  },
+  {
+   "case": "backend",
+   "point": "bank or a payment",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "backend",
+   "point": "mentored",
+   "right": "partly",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Helped two interns to get started"
+   ]
+  },
+  {
+   "case": "nurse",
+   "point": "training as a nurse",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Registered nurse",
+    "Nursing diploma, Sampletown College, 2016 - 2019"
+   ]
+  },
+  {
+   "case": "nurse",
+   "point": "5 years",
+   "right": "shown",
+   "got": "shown",
+   "note": "8.1 years of work",
+   "lines": [
+    "Nurse, Northgate Hospital, intensive care 2022 - present",
+    "Nurse, Elm Street Clinic, surgery 2019 - 2021"
+   ]
+  },
+  {
+   "case": "nurse",
+   "point": "intensive care",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Nurse, Northgate Hospital, intensive care 2022 - present"
+   ]
+  },
+  {
+   "case": "nurse",
+   "point": "leading a team",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "nurse",
+   "point": "life support",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Advanced life support, 2025"
+   ]
+  },
+  {
+   "case": "nurse",
+   "point": "Spanish",
+   "right": "partly",
+   "got": "partly",
+   "note": "",
+   "lines": [
+    "English (native), Spanish (basic)"
+   ]
+  },
+  {
+   "case": "nurse",
+   "point": "CareDesk",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "data analyst",
+   "point": "degree in statistics",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "MSc Statistics, Sampletown University, 2024 - 2026"
+   ]
+  },
+  {
+   "case": "data analyst",
+   "point": "3 years",
+   "right": "partly",
+   "got": "partly",
+   "note": "1.8 years of work",
+   "lines": [
+    "Working student, Bluebird Insurance June 2025 - December 2026",
+    "Internship, City Library 01/2025 - 03/2025"
+   ]
+  },
+  {
+   "case": "data analyst",
+   "point": "SQL",
+   "right": "shown",
+   "got": "partly",
+   "note": "",
+   "lines": [
+    "Cleaned customer data with SQL and Excel"
+   ]
+  },
+  {
+   "case": "data analyst",
+   "point": "Python",
+   "right": "partly",
+   "got": "partly",
+   "note": "",
+   "lines": [
+    "SQL, R, Excel, Tableau",
+    "Attended a two-day Python workshop"
+   ]
+  },
+  {
+   "case": "data analyst",
+   "point": "Power BI",
+   "right": "partly",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "data analyst",
+   "point": "explain results",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Counted visitors and presented the results to the director"
+   ]
+  },
+  {
+   "case": "data analyst",
+   "point": "A/B",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "frontend",
+   "point": "5+ years",
+   "right": "shown",
+   "got": "shown",
+   "note": "7.1 years of work",
+   "lines": [
+    "Frontend Developer, Lantern Media May 2023 - now",
+    "Web Developer, freelance 2020 - April 2023"
+   ]
+  },
+  {
+   "case": "frontend",
+   "point": "React",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Rebuilt the video player in React and TypeScript"
+   ]
+  },
+  {
+   "case": "frontend",
+   "point": "TypeScript",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Rebuilt the video player in React and TypeScript"
+   ]
+  },
+  {
+   "case": "frontend",
+   "point": "accessibility",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Made all forms usable with a keyboard and a screen reader"
+   ]
+  },
+  {
+   "case": "frontend",
+   "point": "university degree",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "frontend",
+   "point": "Playwright",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "frontend",
+   "point": "Java",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "frontend",
+   "point": "performance",
+   "right": "shown",
+   "got": "partly",
+   "note": "no line has Web",
+   "lines": [
+    "Cut the loading time of the start page from 4.1 s to 1.3 s"
+   ]
+  },
+  {
+   "case": "frontend",
+   "point": "German",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "electrician",
+   "point": "training as an electrician",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Finished apprenticeship as an electrician, 2021"
+   ]
+  },
+  {
+   "case": "electrician",
+   "point": "3 years",
+   "right": "shown",
+   "got": "shown",
+   "note": "9.1 years of work",
+   "lines": [
+    "Electrician, Brightline Installations April 2021 - present",
+    "Apprentice, Miller Electric 2018 - March 2021"
+   ]
+  },
+  {
+   "case": "electrician",
+   "point": "licence",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Driving licence class B"
+   ]
+  },
+  {
+   "case": "electrician",
+   "point": "heights",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "electrician",
+   "point": "German",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Languages: Czech (native), German (good)"
+   ]
+  },
+  {
+   "case": "electrician",
+   "point": "with solar systems",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "electrician",
+   "point": "charging stations",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Fitted charging stations for electric cars"
+   ]
+  },
+  {
+   "case": "devops",
+   "point": "3 years",
+   "right": "shown",
+   "got": "missing",
+   "note": "no line has DevOps",
+   "lines": []
+  },
+  {
+   "case": "devops",
+   "point": "Linux",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Runs 80 Linux servers with Ansible",
+    "Linux, Ansible, Docker, Bash, Git, some Python"
+   ]
+  },
+  {
+   "case": "devops",
+   "point": "Kubernetes",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "devops",
+   "point": "Terraform or Ansible",
+   "right": "shown",
+   "got": "shown",
+   "note": "not mentioned: Terraform",
+   "lines": [
+    "Runs 80 Linux servers with Ansible"
+   ]
+  },
+  {
+   "case": "devops",
+   "point": "Prometheus",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Built monitoring with Prometheus and Grafana"
+   ]
+  },
+  {
+   "case": "devops",
+   "point": "Python",
+   "right": "partly",
+   "got": "partly",
+   "note": "",
+   "lines": [
+    "Answered 30 tickets per day and wrote small Bash scripts",
+    "Linux, Ansible, Docker, Bash, Git, some Python"
+   ]
+  },
+  {
+   "case": "devops",
+   "point": "Azure",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  },
+  {
+   "case": "devops",
+   "point": "regulated",
+   "right": "shown",
+   "got": "shown",
+   "note": "",
+   "lines": [
+    "Systems Engineer, Copper Bank Sept 2022 - present"
+   ]
+  },
+  {
+   "case": "devops",
+   "point": "conferences",
+   "right": "missing",
+   "got": "missing",
+   "note": "",
+   "lines": []
+  }
+ ]
+}
